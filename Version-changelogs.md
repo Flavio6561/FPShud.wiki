@@ -11,3 +11,8 @@
 > - Modified README
 > - Added latest build versions
 > - Fixed / added links in ModMenu page
+
+- Version 1.1.2:
+> - Added latest build versions
+> - Full 1.21.x support
+> - Added LICENSE
