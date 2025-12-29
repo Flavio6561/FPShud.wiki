@@ -16,7 +16,3 @@
 > - Added latest build versions
 > - Full 1.21.x support
 > - Added LICENSE
-
-- Version 1.1.2+1.21.9-1.21.10:
-> - Added latest build versions
-> - 1.21.9 and 1.21.10 support
