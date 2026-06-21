@@ -16,3 +16,7 @@
 > - Added latest build versions
 > - Full 1.21.x support
 > - Added LICENSE
+
+- Version 1.1.3:
+> - Added latest build versions
+> - 26.1.x and 26.2 support
