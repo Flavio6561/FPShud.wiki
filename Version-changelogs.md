@@ -19,4 +19,4 @@
 
 - Version 1.1.3:
 > - Added latest build versions
-> - 26.1.x and 26.2 support
+> - 26.1.x and 26.2 support | 21/12/26: added 26.3, 26.4 and 26.4.1 support
